@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/newsletter_agent/__init__.py
+src/newsletter_agent/cli.py
+src/newsletter_agent/graph.py
+src/newsletter_agent/llm.py
+src/newsletter_agent/render.py
+src/newsletter_agent/runner.py
+src/newsletter_agent/scrape.py
+src/newsletter_agent/sources.py
+src/newsletter_agent/types.py
+src/newsletter_agent.egg-info/PKG-INFO
+src/newsletter_agent.egg-info/SOURCES.txt
+src/newsletter_agent.egg-info/dependency_links.txt
+src/newsletter_agent.egg-info/top_level.txt
